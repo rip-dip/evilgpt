@@ -1,0 +1,2 @@
+# evilgpt
+Ai 
